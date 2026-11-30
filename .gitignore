@@ -1,0 +1,66 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Customer data
+/data/
+
+# Credential and certificate files
+.credentials/
+.secrets/
+credentials.json
+*-credentials.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore
+
+# Logs, diagnostics, exports, and backups
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+*.out
+logs/
+diagnostics/
+exports/
+backups/
+*.dump
+*.backup
+*.bak
+*.old
+
+# Build output and generated files
+dist/
+build/
+coverage/
+.cache/
+.next/
+out/
+tmp/
+temp/
+
+# OS, editor, and temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/*.local.json
+*.swp
+*.swo
+*.tmp
+*.temp
+*.orig
+*.rej
+*~

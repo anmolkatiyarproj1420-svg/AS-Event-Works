@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title description">
+  <title id="title">Puja ceremony artwork</title>
+  <desc id="description">An original illustration of a diya framed by a floral mandala in warm ceremonial colours.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4c2418"/>
+      <stop offset=".52" stop-color="#8a3d22"/>
+      <stop offset="1" stop-color="#261914"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#f8c46e" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#f8c46e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="56" height="56" patternUnits="userSpaceOnUse">
+      <circle cx="28" cy="28" r="2" fill="#e7bc78" fill-opacity=".26"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#background)"/>
+  <rect width="1600" height="900" fill="url(#dots)"/>
+  <circle cx="800" cy="420" r="330" fill="url(#glow)"/>
+  <g fill="none" stroke="#efc981" stroke-opacity=".62">
+    <circle cx="800" cy="420" r="260" stroke-width="2"/>
+    <circle cx="800" cy="420" r="220" stroke-width="1"/>
+    <circle cx="800" cy="420" r="176" stroke-width="2"/>
+    <path d="M800 150c32 66 64 92 130 106-66 32-92 64-106 130-32-66-64-92-130-106 66-32 92-64 106-130Zm0 540c-32-66-64-92-130-106 66-32 92-64 106-130 32 66 64 92 130 106-66 32-92 64-106 130Zm-270-270c66-32 92-64 106-130 32 66 64 92 130 106-66 32-92 64-106 130-32-66-64-92-130-106Zm540 0c-66 32-92 64-106 130-32-66-64-92-130-106 66-32 92-64 106-130 32 66 64 92 130 106Z" stroke-width="3"/>
+    <path d="M800 185v470M565 420h470M634 254l332 332m0-332L634 586" stroke-width="1"/>
+  </g>
+  <g transform="translate(0 26)">
+    <path d="M650 502c42 84 108 126 150 126s108-42 150-126c-77 25-223 25-300 0Z" fill="#d98742" stroke="#f4cb83" stroke-width="8"/>
+    <path d="M690 510c64 24 156 24 220 0" fill="none" stroke="#ffe2a8" stroke-width="8" stroke-linecap="round"/>
+    <path d="M800 475c-43-48-28-95 7-143 24 46 41 82 8 129 47-31 80-14 112 20-46 16-83 26-127-6Z" fill="#ffd47a" stroke="#fff0bd" stroke-width="7" stroke-linejoin="round"/>
+    <ellipse cx="800" cy="641" rx="226" ry="24" fill="#1e130f" fill-opacity=".42"/>
+  </g>
+  <g fill="#f3cf8b">
+    <circle cx="800" cy="123" r="8"/><circle cx="800" cy="717" r="8"/>
+    <circle cx="503" cy="420" r="8"/><circle cx="1097" cy="420" r="8"/>
+    <circle cx="590" cy="210" r="6"/><circle cx="1010" cy="210" r="6"/>
+    <circle cx="590" cy="630" r="6"/><circle cx="1010" cy="630" r="6"/>
+  </g>
+</svg>

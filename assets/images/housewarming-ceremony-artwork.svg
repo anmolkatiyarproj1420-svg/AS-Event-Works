@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title description">
+  <title id="title">Housewarming ceremony artwork</title>
+  <desc id="description">An original illustration of a welcoming home, floral doorway garland, rangoli and diya.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2d9a7"/>
+      <stop offset=".55" stop-color="#bd8054"/>
+      <stop offset="1" stop-color="#68402e"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff3d4"/>
+      <stop offset="1" stop-color="#e6c594"/>
+    </linearGradient>
+    <pattern id="dots" width="46" height="46" patternUnits="userSpaceOnUse">
+      <circle cx="23" cy="23" r="2" fill="#fff3d4" fill-opacity=".4"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#background)"/>
+  <rect width="1600" height="900" fill="url(#dots)"/>
+  <path d="M365 770V350L800 126l435 224v420Z" fill="url(#wall)" stroke="#fff0cb" stroke-width="16"/>
+  <path d="M290 370 800 105l510 265-42 70-468-242-468 242Z" fill="#773f2a" stroke="#f4d18e" stroke-width="13" stroke-linejoin="round"/>
+  <path d="M610 770V447c0-112 85-195 190-195s190 83 190 195v323Z" fill="#8d5134" stroke="#f2d19a" stroke-width="13"/>
+  <path d="M655 770V450c0-86 63-151 145-151s145 65 145 151v320Z" fill="#3c2921"/>
+  <path d="M800 308v462" stroke="#d7a45f" stroke-width="8"/>
+  <path d="M615 438c22-42 36-72 38-113 22 26 40 48 73 59 25 8 50 8 74 1 24 7 49 7 74-1 33-11 51-33 73-59 2 41 16 71 38 113" fill="none" stroke="#c04731" stroke-width="13" stroke-linecap="round"/>
+  <g fill="#e69a3c" stroke="#9e4f2d" stroke-width="4">
+    <path d="M654 391c-27-20-24-54 4-64 25 10 29 44 4 64Z"/><path d="M711 353c-25-24-17-57 12-63 23 14 21 47-8 64Z"/>
+    <path d="M771 345c-20-29-5-59 25-59 19 19 9 50-25 59Z"/><path d="M829 345c20-29 5-59-25-59-19 19-9 50 25 59Z"/>
+    <path d="M889 353c25-24 17-57-12-63-23 14-21 47 8 64Z"/><path d="M946 391c27-20 24-54-4-64-25 10-29 44-4 64Z"/>
+  </g>
+  <path d="M490 774c26-78 93-118 157-118s131 40 157 118" fill="none" stroke="#a3422e" stroke-width="10"/>
+  <path d="M585 765c21-36 56-55 94-55s73 19 94 55M622 775c13-20 33-31 57-31s44 11 57 31" fill="none" stroke="#f4d18e" stroke-width="8"/>
+  <g transform="translate(0 10)">
+    <path d="M1060 700c28 53 73 79 105 79s77-26 105-79c-54 18-156 18-210 0Z" fill="#c66b37" stroke="#f4d18e" stroke-width="7"/>
+    <path d="M1165 681c-29-32-19-63 5-95 16 31 27 55 5 86 31-20 53-9 74 13-31 11-56 17-84-4Z" fill="#ffd46e" stroke="#fff0bd" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+</svg>

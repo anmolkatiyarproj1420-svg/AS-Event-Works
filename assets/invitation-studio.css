@@ -1,0 +1,145 @@
+.invitation-studio-heading{max-width:900px;margin-bottom:32px}
+.invitation-studio-heading h3{max-width:760px;font-size:clamp(38px,4vw,54px);line-height:1.04}
+.invitation-event-form{display:grid;grid-template-columns:minmax(220px,360px) minmax(160px,220px) 1fr;align-items:end;gap:14px;padding:18px 20px;margin-bottom:22px;border:1px solid #e6dece;background:linear-gradient(110deg,#f9f6ef,#fff)}
+.invitation-event-form label,.invitation-editor-fields label{display:grid;gap:7px;color:#625b4e;font-size:10px;font-weight:600;letter-spacing:.35px}
+.invitation-event-form select,.invitation-editor-fields input,.invitation-editor-fields select,.invitation-editor-fields textarea{width:100%;min-height:43px;padding:10px 12px;border:1px solid #dcd4c5;border-radius:2px;background:#fff;color:#2d2923;font:12px Montserrat,sans-serif;outline:none}
+.invitation-event-form select:focus,.invitation-editor-fields input:focus,.invitation-editor-fields select:focus,.invitation-editor-fields textarea:focus{border-color:#b3904f;box-shadow:0 0 0 3px rgba(185,144,79,.12)}
+.invitation-event-hint{align-self:center;color:#81796b;font-size:10px;line-height:1.7}
+.invitation-design-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.invitation-empty-state{grid-column:1/-1;display:grid;justify-items:center;gap:10px;min-height:245px;align-content:center;border:1px dashed #c9b991;background:radial-gradient(circle at 50% 30%,#fffdf8,#f2ecdf);text-align:center}
+.invitation-empty-state>span{color:#ad8c4d;font-size:28px}
+.invitation-empty-state strong{font:600 26px "Cormorant Garamond",serif;color:#332c20}
+.invitation-empty-state p{margin:0;color:#786f60;font-size:11px}
+.invitation-design-card{min-width:0;overflow:hidden;border:1px solid #e7dece;background:#fff;box-shadow:0 12px 35px rgba(44,34,19,.09);transition:transform .28s,box-shadow .28s,border-color .28s}
+.invitation-design-card:hover{transform:translateY(-4px);box-shadow:0 20px 46px rgba(44,34,19,.15)}
+.invitation-design-card.is-selected{border-color:#b08b49;box-shadow:0 0 0 2px rgba(176,139,73,.18),0 18px 42px rgba(44,34,19,.13)}
+.invitation-card-stage{position:relative;padding:16px;background:#f2eee6;cursor:pointer}
+.invitation-card-visual{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;aspect-ratio:5/7;overflow:hidden;background:var(--invite-ink);color:var(--invite-text);font-family:var(--invite-font);text-align:var(--invite-align)}
+.invitation-card-image{position:absolute;z-index:-3;inset:0;width:100%;height:100%;object-fit:cover}
+.invitation-image-overlay{position:absolute;z-index:-2;inset:0;background:linear-gradient(155deg,rgba(13,11,9,var(--invite-overlay)),rgba(15,13,11,var(--invite-overlay)) 65%,rgba(12,10,9,var(--invite-overlay)))}
+.invitation-card-copy{position:relative;z-index:1;display:flex;flex-direction:column;align-items:var(--invite-content-align,center);justify-content:center;width:100%;height:100%;padding:10% 12%;color:var(--invite-text);transform:translateY(var(--invite-shift))}
+.invitation-card-copy>*{max-width:100%}
+.invitation-card-copy p,.invitation-modern-copy p{margin:0}
+.invitation-card--royal::after{position:absolute;z-index:-1;inset:5%;border:1px solid rgba(230,199,126,.86);content:""}
+.invitation-card--royal .invitation-card-copy{padding:12% 13%}
+.invitation-card--royal .invite-kicker,.invitation-card--editorial .invite-kicker{color:var(--invite-accent)}
+.invite-recipient{margin-bottom:5%!important;color:var(--invite-accent);font:italic 1.06em "Cormorant Garamond",Georgia,serif}
+.invite-kicker{margin-bottom:6%!important;font:600 clamp(7px,1vw,10px) Montserrat,Arial,sans-serif;letter-spacing:.19em}
+.invite-overline{margin-bottom:2%!important;color:var(--invite-accent);font:600 clamp(8px,1.1vw,11px) Montserrat,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.invitation-card-visual h4{margin:0 0 5%;font:600 var(--invite-heading-size) var(--invite-font);line-height:1.02;overflow-wrap:anywhere}
+.invite-hosts{font:500 clamp(13px,1.8vw,22px) var(--invite-font);line-height:1.1;overflow-wrap:anywhere}
+.invite-rule{display:block;width:24%;height:1px;margin:6% auto;background:var(--invite-accent);opacity:.88}
+.invitation-card-visual[style*="--invite-align:left"] .invite-rule{margin-left:0}
+.invitation-card-visual[style*="--invite-align:right"] .invite-rule{margin-right:0}
+.invite-message{margin:0 auto 5%!important;max-width:95%;font:500 clamp(9px,1.3vw,14px)/1.45 var(--invite-font);overflow-wrap:anywhere}
+.invite-event-details{display:grid;gap:2%;font:500 clamp(8px,1vw,11px)/1.35 Montserrat,Arial,sans-serif;overflow-wrap:anywhere}
+.invite-event-details p{margin:0}
+.invite-address{font-size:.88em!important;opacity:.88}
+.invite-custom,.invite-rsvp{margin-top:4%!important;font:500 clamp(7px,.9vw,10px)/1.4 Montserrat,Arial,sans-serif}
+.invite-brand{display:block;margin-top:auto;padding-top:6%;color:var(--invite-accent);font:600 clamp(7px,.9vw,10px) Montserrat,Arial,sans-serif;letter-spacing:.19em}
+.invitation-placeholder{opacity:.68;font-style:italic}
+.invitation-card--editorial{justify-content:flex-start;text-align:left!important}
+.invitation-card--editorial .invitation-image-overlay{background:linear-gradient(90deg,rgba(13,11,9,.9),rgba(15,13,11,.68) 52%,rgba(15,13,11,.08))}
+.invitation-card--editorial .invitation-card-copy{--invite-content-align:flex-start;width:78%;padding:14% 10%;align-items:flex-start}
+.invitation-card--editorial .invite-kicker{writing-mode:vertical-rl;position:absolute;right:4%;top:12%;margin:0!important}
+.invitation-card--editorial .invite-rule{margin-left:0}
+.invitation-card--editorial .invite-brand{margin-top:10%}
+.invitation-card--botanical .invitation-image-overlay{background:rgba(22,25,18,var(--invite-overlay))}
+.invitation-card--botanical .invitation-card-copy{width:82%;height:88%;padding:9% 9%;background:rgba(250,246,234,.9);color:var(--invite-text);box-shadow:0 0 0 1px var(--invite-accent),0 0 0 7px rgba(255,255,255,.2)}
+.invitation-card--botanical .invite-kicker,.invitation-card--botanical .invite-brand{color:var(--invite-ink)}
+.invitation-card--botanical .invite-message{font-style:italic}
+.invitation-card--modern{align-items:flex-end;background:var(--invite-paper);color:var(--invite-ink);font-family:var(--invite-font)}
+.invitation-card--modern .invitation-card-image{height:56%;bottom:auto}
+.invitation-card--modern .invitation-image-overlay{inset:0 0 auto;height:56%;background:linear-gradient(0deg,rgba(16,14,12,var(--invite-overlay)),transparent 68%)}
+.invitation-card--modern .invitation-decoration{z-index:0;top:3%;left:3%;width:94%;height:50%;border:1px solid rgba(255,255,255,.7)}
+.invitation-modern-copy{position:absolute;inset:43% 0 0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:8% 10%;background:var(--invite-paper);color:var(--invite-text);text-align:var(--invite-align);transform:translateY(var(--invite-shift))}
+.invitation-modern-copy .invite-kicker{color:#967542}
+.invitation-modern-copy .invite-overline{color:#967542}
+.invitation-modern-copy .invite-rule{margin-left:0}
+.invitation-modern-copy .invite-brand{color:#967542}
+.invitation-decoration{position:absolute;z-index:0;pointer-events:none}
+.invitation-decoration--none{display:none}
+.invitation-decoration--floral::before,.invitation-decoration--floral::after{position:absolute;content:"✦";color:var(--invite-accent);font:clamp(20px,4vw,38px) Georgia,serif;opacity:.85}
+.invitation-decoration--floral::before{top:8%;left:8%}
+.invitation-decoration--floral::after{right:8%;bottom:8%}
+.invitation-decoration--mandala::before{position:absolute;top:6%;left:50%;display:grid;width:44px;height:44px;place-items:center;border:1px solid var(--invite-accent);border-radius:50%;color:var(--invite-accent);content:"✧";font-size:23px;transform:translateX(-50%)}
+.invitation-decoration--geometric{inset:4%;border:1px solid rgba(230,199,126,.65)}
+.invitation-decoration--geometric::before{position:absolute;top:0;bottom:0;left:8%;border-left:1px solid rgba(230,199,126,.6);content:""}
+.invitation-decoration--minimal{inset:5%;border:1px solid rgba(255,255,255,.6)}
+.invitation-selected-badge{position:absolute;top:24px;right:24px;padding:8px 11px;background:#191611;color:#f5dc9c;font:600 8px Montserrat,sans-serif;letter-spacing:.9px;text-transform:uppercase;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.invitation-design-info{padding:19px 20px 21px}
+.invitation-design-index{color:#9a7841;font:600 8px Montserrat,sans-serif;letter-spacing:1.4px}
+.invitation-design-info h4{margin:7px 0 4px;color:#252119;font:600 25px "Cormorant Garamond",serif}
+.invitation-design-info p{min-height:32px;margin:0;color:#777064;font-size:10px;line-height:1.6}
+.invitation-design-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px}
+.invitation-design-actions .button{min-height:38px;padding:0 12px;font-size:8px;letter-spacing:.7px}
+.invitation-select-button{border-color:#ddd2bd}
+.button-dark{display:inline-flex;align-items:center;justify-content:center;border:1px solid #211e18;background:#211e18;color:#f2dfb6;font:600 9px Montserrat,sans-serif;letter-spacing:.7px;text-transform:uppercase;cursor:pointer}
+.button-dark:hover{background:#403721}
+.invitation-format-label{display:flex;align-items:center;gap:6px;color:#70695d;font-size:8px}
+.invitation-format-label select{min-height:36px;padding:0 7px;border:1px solid #ddd4c5;background:#fff;color:#3e382e;font:10px Montserrat,sans-serif}
+.invitation-studio-footer{display:flex;align-items:center;gap:10px;margin-top:24px}
+.invitation-studio-footer [aria-disabled="true"]{opacity:.5;pointer-events:none}
+.invitation-local-note{margin:13px 0 0;color:#81796b;font-size:9px;line-height:1.7}
+.invitation-editor-dialog,.invitation-fullsize-dialog{width:min(1120px,calc(100vw - 28px));max-width:none;max-height:calc(100vh - 28px);padding:0;border:1px solid #d4c39f;background:#fbf9f4;color:#29251d;box-shadow:0 30px 90px rgba(0,0,0,.38)}
+.invitation-editor-dialog::backdrop,.invitation-fullsize-dialog::backdrop{background:rgba(14,12,9,.75);backdrop-filter:blur(4px)}
+.invitation-editor-shell{display:flex;max-height:calc(100vh - 30px);flex-direction:column}
+.invitation-editor-header{display:flex;align-items:flex-start;justify-content:space-between;padding:20px 26px 16px;border-bottom:1px solid #e8dfce;background:#fff}
+.invitation-editor-header .eyebrow{margin-bottom:5px;font-size:8px;letter-spacing:1.8px}
+.invitation-editor-header h2{margin:0;font:600 31px "Cormorant Garamond",serif}
+.invitation-editor-header p:last-child{margin:4px 0 0;color:#7a7264;font-size:10px}
+.invitation-dialog-close{display:grid;width:38px;height:38px;flex:none;place-items:center;border:1px solid #ded5c5;background:transparent;color:#423a2c;font:28px/1 Montserrat,sans-serif;cursor:pointer}
+.invitation-editor-body{display:grid;grid-template-columns:minmax(310px,.95fr) minmax(360px,1.05fr);gap:24px;min-height:0;overflow:auto;padding:22px 26px}
+.invitation-editor-fields{display:grid;align-content:start;grid-template-columns:1fr;gap:13px}
+.invitation-editor-fields textarea{min-height:70px;resize:vertical;line-height:1.5}
+.invitation-editor-fields input[type=color]{height:43px;padding:4px}
+.invitation-editor-fields input[type=range]{min-height:25px;padding:0;accent-color:#a17d40}
+.invitation-editor-fields output{float:right;color:#9a7841;font-size:9px}
+.invitation-field-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.invitation-editor-section{display:flex;align-items:center;gap:12px;padding:12px 0 2px;border-top:1px solid #e9e1d3}
+.invitation-editor-section:first-child{border-top:0}
+.invitation-editor-step{display:grid;width:34px;height:34px;flex:none;place-items:center;border:1px solid #c9ae76;color:#99783f;font:600 10px Montserrat,sans-serif}
+.invitation-editor-section h3{margin:0;font:600 21px "Cormorant Garamond",serif}
+.invitation-editor-section p{margin:2px 0 0;color:#837a6c;font-size:9px}
+.invitation-editor-preview{position:sticky;top:0;align-self:start;padding:14px;background:#efebe2;border:1px solid #e2d9c8}
+.invitation-editor-preview-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.invitation-editor-preview-head span{color:#927344;font:600 8px Montserrat,sans-serif;letter-spacing:1.4px}
+.invitation-editor-preview-head button{border:0;background:none;color:#665a43;font:500 9px Montserrat,sans-serif;cursor:pointer}
+.invitation-editor-card{width:min(100%,410px);margin:0 auto}
+.invitation-editor-card .invitation-card-visual{box-shadow:0 14px 35px rgba(29,23,16,.22)}
+.invitation-editor-footer{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 26px;border-top:1px solid #e8dfce;background:#fff}
+.invitation-editor-footer>div{display:flex;gap:8px}
+.invitation-editor-footer .button{min-height:42px}
+.invitation-fullsize-dialog{width:min(580px,calc(100vw - 24px));padding:20px;background:#efece4;overflow:visible}
+.invitation-fullsize-dialog>.invitation-dialog-close{position:absolute;z-index:3;top:8px;right:8px;background:#fff}
+.invitation-fullsize-card{width:min(100%,500px);margin:0 auto}
+.invitation-card-visual--full{max-height:calc(100vh - 70px);box-shadow:0 20px 55px rgba(0,0,0,.3)}
+
+@media(max-width:900px){
+  .invitation-event-form{grid-template-columns:1fr 1fr}
+  .invitation-event-hint{grid-column:1/-1}
+  .invitation-editor-body{grid-template-columns:minmax(270px,.9fr) minmax(300px,1.1fr);gap:16px;padding:18px}
+}
+@media(max-width:680px){
+  .invitation-design-grid{grid-template-columns:1fr;gap:16px}
+  .invitation-event-form{grid-template-columns:1fr}
+  .invitation-event-hint{grid-column:auto}
+  .invitation-card-stage{padding:12px}
+  .invitation-design-info{padding:16px}
+  .invitation-design-info p{min-height:0}
+  .invitation-editor-dialog{width:calc(100vw - 12px);max-height:calc(100vh - 12px)}
+  .invitation-editor-shell{max-height:calc(100vh - 14px)}
+  .invitation-editor-header{padding:15px}
+  .invitation-editor-header h2{font-size:26px}
+  .invitation-editor-body{grid-template-columns:1fr;overflow:auto;padding:15px}
+  .invitation-editor-preview{position:static;grid-row:1}
+  .invitation-editor-card{width:min(100%,330px)}
+  .invitation-editor-footer{padding:12px 15px}
+  .invitation-editor-footer .button{min-height:38px;padding:0 10px;font-size:8px}
+  .invitation-studio-footer{align-items:stretch;flex-direction:column}
+  .invitation-studio-footer .button{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  .invitation-design-card{transition:none}
+  .invitation-design-card:hover{transform:none}
+}

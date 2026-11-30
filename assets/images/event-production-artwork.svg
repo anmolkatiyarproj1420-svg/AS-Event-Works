@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title description">
+  <title id="title">Event production artwork</title>
+  <desc id="description">An original illustration of a small event stage with sound equipment and focused lighting.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#161b27"/>
+      <stop offset="1" stop-color="#312331"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f0d496" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#f0d496" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="stars" width="70" height="70" patternUnits="userSpaceOnUse">
+      <circle cx="18" cy="21" r="2" fill="#e8d39e" fill-opacity=".4"/>
+      <circle cx="54" cy="56" r="1.5" fill="#e8d39e" fill-opacity=".28"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#background)"/>
+  <rect width="1600" height="900" fill="url(#stars)"/>
+  <path d="M470 86h660v32H470zM488 118v415h26V118m576 0v415h26V118M514 235h562M514 352h562M514 469h562" fill="none" stroke="#d7bb7f" stroke-width="14"/>
+  <path d="m585 118-140 390h330L620 118Zm430 0L850 508h330l-140-390Z" fill="url(#beam)"/>
+  <g fill="#f3d996" stroke="#fff0bd" stroke-width="6">
+    <path d="M554 132h72l-12 40h-48Z"/><path d="M974 132h72l-12 40h-48Z"/>
+  </g>
+  <path d="M240 651h1120v170H240z" fill="#443044" stroke="#c7a86c" stroke-width="8"/>
+  <path d="M300 651h1000v18H300z" fill="#edc979"/>
+  <g fill="#191a22" stroke="#d4bb82" stroke-width="8">
+    <rect x="162" y="575" width="92" height="246" rx="8"/><circle cx="208" cy="645" r="25"/><circle cx="208" cy="738" r="37"/>
+    <rect x="1346" y="575" width="92" height="246" rx="8"/><circle cx="1392" cy="645" r="25"/><circle cx="1392" cy="738" r="37"/>
+  </g>
+  <path d="M0 824h1600" stroke="#edc979" stroke-opacity=".7" stroke-width="5"/>
+</svg>
