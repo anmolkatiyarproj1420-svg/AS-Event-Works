@@ -4,7 +4,7 @@ The project already has a root-level Express server. The Event Blueprint Maker u
 
 ## Local setup
 
-Requirements: Node.js 22 or later. This project was validated with Node.js v24.21.0.
+Requirements: Node.js 20.19 or later. The dependency set is compatible with Node.js 20.19.
 
 Install dependencies and copy the example configuration if you do not already have `.env`:
 
@@ -16,7 +16,7 @@ Copy-Item .env.example .env
 The root `.env.example` contains:
 
 ```dotenv
-HOST=127.0.0.1
+HOST=0.0.0.0
 PORT=5000
 OPENAI_API_KEY=
 OPENAI_MODEL=gpt-4o-mini
@@ -43,9 +43,15 @@ Start the backend and the existing website together:
 npm.cmd run dev
 ```
 
-The server runs at `http://127.0.0.1:5000` (also reachable as `http://localhost:5000`). Use `npm.cmd start` without watch mode. The server serves the current frontend at its root.
+The server runs at `http://localhost:5000`. Use `npm.cmd start` without watch mode. The server serves the current frontend at its root and binds to all network interfaces by default; production always binds to `0.0.0.0`.
 
 Alternatively, run the frontend with VS Code Live Server at `http://localhost:5500`; the browser automatically sends API requests to `http://localhost:5000`. CORS allows only the configured `FRONTEND_ORIGIN`. For a different split frontend/backend origin, set `window.ASEW_API_BASE_URL` before `script.js` loads and set `FRONTEND_ORIGIN` to the exact frontend origin, then restart the backend.
+
+## Voroa deployment
+
+The Node.js app, `package.json`, and `server.mjs` are at the repository root; there is no `Backend` subdirectory or separate frontend build. Configure Voroa with the repository root as its Root Directory, Node.js 20.19 or later, `npm ci --omit=dev` as the Build Command, and `npm start` as the Start Command. Voroa must provide `PORT`; do not set a fixed production port. The production server binds to `0.0.0.0`.
+
+Set `NODE_ENV=production` and `FRONTEND_ORIGIN` to the exact public site origin (for example, `https://as-event-works.getvoroa.com`). Configure provider credentials through Voroa's environment settings, not repository files. Blueprint generation requires at least one of `GEMINI_API_KEY` or `GROQ_API_KEY`; configure both for fallback. Enquiry persistence requires `ENQUIRY_QUEUE_ENCRYPTION_KEY`. Gmail (`GMAIL_SMTP_USER`, `GMAIL_SMTP_APP_PASSWORD`), OpenAI (`OPENAI_API_KEY`), and Google OAuth/Sheets (`GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REDIRECT_URI`, `GOOGLE_SHEETS_SPREADSHEET_ID`, `GOOGLE_SHEETS_ADMIN_TOKEN`) are optional integrations and can be added when enabled. Use the actual Voroa public origin for Google OAuth's redirect URI if that integration is enabled.
 
 ## Gemini test endpoint
 

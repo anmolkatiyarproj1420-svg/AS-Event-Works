@@ -123,15 +123,15 @@ export function getGoogleSheetsConfig() {
   };
 }
 
-export function getServerConfig() {
-  const port = process.env.PORT ? Number(process.env.PORT) : 5000;
+export function getServerConfig(env = process.env) {
+  const port = env.PORT ? Number(env.PORT) : 5000;
   if (!Number.isInteger(port) || port < 1 || port > 65_535) {
     throw new Error('PORT must be an integer between 1 and 65535.');
   }
 
   return {
-    host: process.env.HOST?.trim() || '127.0.0.1',
+    host: env.NODE_ENV === 'production' ? '0.0.0.0' : env.HOST?.trim() || '0.0.0.0',
     port,
-    frontendOrigin: process.env.FRONTEND_ORIGIN?.trim() || DEFAULT_FRONTEND_ORIGIN
+    frontendOrigin: env.FRONTEND_ORIGIN?.trim() || DEFAULT_FRONTEND_ORIGIN
   };
 }

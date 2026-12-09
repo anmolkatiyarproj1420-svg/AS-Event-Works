@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=22"
+    "node": ">=20.19.0"
   },
   "scripts": {
     "start": "node server.mjs",
@@ -12,16 +12,16 @@
     "test": "node --test"
   },
   "dependencies": {
-    "@google/genai": "^3.6.1",
+    "@google/genai": "^2.32.0",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
     "express-rate-limit": "^8.7.5",
-    "googleapis": "^190.0.0",
+    "googleapis": "^176.0.0",
     "groq-sdk": "^1.6.0",
     "helmet": "^8.3.0",
     "nodemailer": "^10.6.1",
-    "openai": "^7.62.0"
+    "openai": "^6.49.0"
   },
   "devDependencies": {
     "supertest": "^7.3.2"

@@ -619,12 +619,16 @@ export { app };
 const invokedFile = process.argv[1] ? path.resolve(process.argv[1]) : '';
 if (invokedFile === fileURLToPath(import.meta.url)) {
   const { port, host } = serverConfig;
-  app.listen(port, host, () => {
-    console.log(`AS Event Works server listening at http://${host}:${port}`);
+  const server = app.listen(port, host);
+  server.once('error', error => {
+    console.error('AS Event Works server failed to start.', {
+      code: error?.code || 'SERVER_START_FAILED'
+    });
+    process.exitCode = 1;
+  });
+  server.once('listening', () => {
+    console.log(`AS Event Works server listening on port ${port}.`);
     startPendingNotificationRetryWorker();
-    if (!process.env.OPENAI_API_KEY?.trim()) {
-      console.warn('OPENAI_API_KEY is not configured. OpenAI-backed assistant tools use their local demo behavior.');
-    }
     if (!getGeminiConfig().configured) {
       console.warn('GEMINI_API_KEY is not configured. Blueprint generation will use Groq if available.');
     }
