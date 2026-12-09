@@ -55,6 +55,7 @@ const apiLimiter = rateLimit({
   limit: 120,
   standardHeaders: true,
   legacyHeaders: false,
+  skip: request => request.originalUrl.split('?')[0] === '/api/health',
   message: { error: 'Too many requests. Please try again later.' }
 });
 const aiLimiter = rateLimit({

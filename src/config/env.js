@@ -130,7 +130,7 @@ export function getServerConfig(env = process.env) {
   }
 
   return {
-    host: env.NODE_ENV === 'production' ? '0.0.0.0' : env.HOST?.trim() || '0.0.0.0',
+    host: env.NODE_ENV === 'production' ? '0.0.0.0' : env.HOST?.trim() || '127.0.0.1',
     port,
     frontendOrigin: env.FRONTEND_ORIGIN?.trim() || DEFAULT_FRONTEND_ORIGIN
   };

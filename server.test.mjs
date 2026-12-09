@@ -13,6 +13,12 @@ test('health reports provider configuration without exposing secrets', async () 
   assert.equal(JSON.stringify(response.body).includes('GEMINI_API_KEY'), false);
 });
 
+test('health endpoint stays available beyond the general API rate limit', async () => {
+  for (let attempt = 0; attempt < 125; attempt += 1) {
+    await request(app).get('/api/health').expect(200);
+  }
+});
+
 test('integration status marks unconfigured services explicitly', async () => {
   const response = await request(app).get('/api/integrations/status').expect(200);
   assert.equal(response.body.integrations.database, 'not_configured');
